@@ -5,8 +5,8 @@ schema, API contract, test plan and a browsable explorer. **Architecture and dat
 has been applied to the product.** No migration was run, no D1 database created, no Worker deployed,
 no client component changed. The live database was read with `select` statements only.
 
-**Explore it visually:** open [`docs/index.html`](docs/index.html) — one self-contained file, no
-build step, works from disk. Five views: the tree with per-category attributes and filters, the
+**Explore it visually:** [logansolamanhermes.github.io/nextstoptaxonomy](https://logansolamanhermes.github.io/nextstoptaxonomy/)
+— or open [`docs/index.html`](docs/index.html) locally, which is the same self-contained file. Five views: the tree with per-category attributes and filters, the
 87-attribute registry, the filter matrix with the buyer's bar/rail preview, 22 example listings, and
 the design rationale with the open decisions.
 
