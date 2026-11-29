@@ -4,8 +4,8 @@ Build a static, browsable explorer for the taxonomy proposal.
 
     python3 scripts/build_site.py
 
-Emits `site/index.html` (self-contained: data inlined, no network, opens from disk) and
-`site/data.json` (the same payload, for anyone who wants to query it).
+Emits `docs/index.html` (self-contained: data inlined, no network, opens from disk) and
+`docs/data.json` (the same payload, for anyone who wants to query it).
 
 The payload is **reference-by-key**, not object-per-category. A node carries `a: [[key, required,
 order], …]` and `f: [[key, surface, scope, order], …]`; the full attribute and filter records live
@@ -24,7 +24,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "site"
+OUT = ROOT / "docs"   # GitHub Pages can serve / or /docs, nothing else
 
 INTENT_LABELS = {
     "sale": "For Sale", "free": "Free", "wanted": "Wanted", "rent": "For Rent",
@@ -140,8 +140,8 @@ def build():
     (OUT / "index.html").write_text(tpl.replace("__DATA__", payload), encoding="utf-8")
 
     size = (OUT / "index.html").stat().st_size
-    print(f"site/data.json   {len(payload.encode()):,} bytes")
-    print(f"site/index.html  {size:,} bytes")
+    print(f"docs/data.json   {len(payload.encode()):,} bytes")
+    print(f"docs/index.html  {size:,} bytes")
     print(f"  tree           {report['departments']}/{report['categories']}/{report['subcategories']}"
           f"  ({report['leaves']} leaves)")
     print(f"  attributes     {report['attributes']}  attachments {report['attachments']:,}")

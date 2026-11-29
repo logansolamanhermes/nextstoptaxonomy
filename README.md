@@ -5,7 +5,7 @@ schema, API contract, test plan and a browsable explorer. **Architecture and dat
 has been applied to the product.** No migration was run, no D1 database created, no Worker deployed,
 no client component changed. The live database was read with `select` statements only.
 
-**Explore it visually:** open [`site/index.html`](site/index.html) — one self-contained file, no
+**Explore it visually:** open [`docs/index.html`](docs/index.html) — one self-contained file, no
 build step, works from disk. Five views: the tree with per-category attributes and filters, the
 87-attribute registry, the filter matrix with the buyer's bar/rail preview, 22 example listings, and
 the design rationale with the open decisions.
@@ -26,7 +26,7 @@ actually stands) and §11 (the six decisions that need you).
 | `taxonomy-schema.sql` | D1-compatible proposal — 21 tables, 3 views, 5 triggers |
 | `taxonomy-seed.sql` | generated seed, one transaction |
 | `examples/` | 22 listings across 12 departments, 10 filter scenarios as executable SQL |
-| `site/index.html` | the same data as a browsable explorer (generated; do not hand-edit) |
+| `docs/index.html` | the same data as a browsable explorer (generated; do not hand-edit) |
 | `build-report.json` | the counts every document quotes |
 
 ## Re-run everything
@@ -35,7 +35,7 @@ actually stands) and §11 (the six decisions that need you).
 python3 scripts/build_data.py          # regenerate the CSVs and the seed
 python3 scripts/validate.py            # 78 assertions: structural, cross-file, 25 negative, 4 plans, 5 market
 python3 scripts/validate_listings.py   # 47 assertions: 22 listings, 10 filter scenarios
-python3 scripts/build_site.py          # regenerate site/index.html from the CSVs
+python3 scripts/build_site.py          # regenerate docs/index.html from the CSVs
 ```
 
 Four scripts exit non-zero on any failure. The 25 negative tests are real `INSERT`s that must be
