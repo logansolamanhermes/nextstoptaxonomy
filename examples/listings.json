@@ -1,0 +1,430 @@
+[
+  {
+    "key": "E01",
+    "dept": "Electronics",
+    "intent": "sale",
+    "title": "iPhone 17 Pro 256GB, black, 95% battery",
+    "category": "electronics.phones.smartphones",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 6800.0,
+    "condition": "like_new",
+    "posted_at": "2026-11-27T09:00:00Z",
+    "attributes": {
+      "brand": "Apple",
+      "model": "iPhone 17 Pro",
+      "storage_gb": 256,
+      "ram_gb": 8,
+      "battery_health_pct": 95,
+      "colour": "black",
+      "condition": "like_new",
+      "operating_system": "ios",
+      "warranty_status": "expired"
+    }
+  },
+  {
+    "key": "E02",
+    "dept": "Electronics",
+    "intent": "wanted",
+    "title": "WTB iPhone 17 Pro, any colour, budget 6000",
+    "category": "electronics.phones.smartphones",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 6000.0,
+    "posted_at": "2026-11-26T18:30:00Z",
+    "attributes": {
+      "brand": "Apple",
+      "model": "iPhone 17 Pro",
+      "storage_gb": 256
+    }
+  },
+  {
+    "key": "E03",
+    "dept": "Electronics",
+    "intent": "free",
+    "title": "Free: MacBook Air M1, screen flickers",
+    "category": "electronics.computers.laptops",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 0.0,
+    "condition": "for_parts",
+    "posted_at": "2026-11-24T12:00:00Z",
+    "attributes": {
+      "brand": "Apple",
+      "model": "MacBook Air M1",
+      "storage_gb": 256,
+      "ram_gb": 8,
+      "processor": "Apple M1",
+      "screen_size_in": 13.3,
+      "operating_system": "macos",
+      "condition": "for_parts"
+    }
+  },
+  {
+    "key": "E04",
+    "dept": "Electronics",
+    "intent": "sale",
+    "title": "Sony WH-1000XM5 headphones, boxed",
+    "category": "electronics.audio.headphones",
+    "city": "sg",
+    "currency": "SGD",
+    "price": 320.0,
+    "condition": "open_box",
+    "posted_at": "2026-11-28T02:10:00Z",
+    "attributes": {
+      "brand": "Sony",
+      "condition": "open_box",
+      "colour": "black",
+      "connectivity": "bluetooth"
+    }
+  },
+  {
+    "key": "E05",
+    "dept": "Vehicles",
+    "intent": "sale",
+    "title": "2019 Toyota Prius, 68,000 km, one owner",
+    "category": "vehicles.cars.hatchback",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 138000.0,
+    "condition": "good",
+    "posted_at": "2026-11-25T08:00:00Z",
+    "attributes": {
+      "make": "toyota",
+      "model": "Prius",
+      "year": 2019,
+      "mileage_km": 68000,
+      "transmission": "cvt",
+      "fuel_type": "hybrid",
+      "body_type": "hatchback",
+      "engine_cc": 1800,
+      "drivetrain": "fwd",
+      "seats": 5,
+      "condition": "good"
+    }
+  },
+  {
+    "key": "E06",
+    "dept": "Vehicles",
+    "intent": "sale",
+    "title": "Trek Domane SL5 road bike, 54cm, carbon",
+    "category": "vehicles.bicycles.road",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 9800.0,
+    "condition": "good",
+    "posted_at": "2026-11-23T15:40:00Z",
+    "attributes": {
+      "brand": "Trek",
+      "frame_size_cm": 54,
+      "wheel_size_in": 28,
+      "frame_material": "carbon",
+      "condition": "good",
+      "colour": "blue"
+    }
+  },
+  {
+    "key": "E07",
+    "dept": "Home",
+    "intent": "sale",
+    "title": "IKEA Kivik 3-seat sofa, grey fabric, 228cm",
+    "category": "home-living.furniture.sofas-chairs",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 1800.0,
+    "condition": "good",
+    "posted_at": "2026-11-22T11:00:00Z",
+    "attributes": {
+      "brand": "IKEA",
+      "model": "Kivik",
+      "condition": "good",
+      "colour": "grey",
+      "material": "fabric",
+      "width_cm": 228,
+      "depth_cm": 95,
+      "height_cm": 83,
+      "seats": 3
+    }
+  },
+  {
+    "key": "E08",
+    "dept": "Property",
+    "intent": "rent",
+    "title": "2-bed flat, Sai Ying Pun, furnished, HK$26,000/month",
+    "category": "property.residential-rent.apartments",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 26000.0,
+    "posted_at": "2026-11-28T07:00:00Z",
+    "attributes": {
+      "property_type": "apartment",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "floor_area": 52,
+      "furnishing": "full",
+      "lease_months": 12,
+      "available_from": "2026-12-15",
+      "deposit_months": 2,
+      "has_parking": 0,
+      "pet_allowed": 1,
+      "building_age_years": 18
+    }
+  },
+  {
+    "key": "E09",
+    "dept": "Property",
+    "intent": "sale",
+    "title": "1-bed flat for sale, Kwun Tong, 38 m², vacant",
+    "category": "property.residential-sale.apartments",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 5200000.0,
+    "posted_at": "2026-11-20T09:30:00Z",
+    "attributes": {
+      "property_type": "apartment",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floor_area": 38,
+      "furnishing": "unfurnished",
+      "building_age_years": 32,
+      "has_parking": 0
+    }
+  },
+  {
+    "key": "E10",
+    "dept": "Jobs",
+    "intent": "job",
+    "title": "Senior backend engineer, hybrid, HK$55,000–70,000/month",
+    "category": "jobs.full-time.tech",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": null,
+    "posted_at": "2026-11-27T03:00:00Z",
+    "attributes": {
+      "employment_type": "full_time",
+      "salary_period": "month",
+      "experience_level": "senior",
+      "work_arrangement": "hybrid",
+      "remote_available": 0,
+      "education_required": "bachelor",
+      "language_requirement": "en"
+    }
+  },
+  {
+    "key": "E11",
+    "dept": "Services",
+    "intent": "service",
+    "title": "Handyman for small repairs, $450/hour, HK Island",
+    "category": "services.home-services.repairs",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 450.0,
+    "posted_at": "2026-11-26T05:20:00Z",
+    "attributes": {
+      "pricing_model": "hourly",
+      "remote_available": 0,
+      "availability": "weekend",
+      "years_experience": 12
+    }
+  },
+  {
+    "key": "E12",
+    "dept": "Events",
+    "intent": "event",
+    "title": "Vinyl listening night, 8pm, 18+, 60 seats",
+    "category": "events.music",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 120.0,
+    "posted_at": "2026-11-25T13:00:00Z",
+    "attributes": {
+      "event_dates": "2026-12-05/2026-12-05",
+      "venue_name": "Soho House",
+      "age_restriction": "18_plus",
+      "capacity": 60,
+      "is_online": 0
+    }
+  },
+  {
+    "key": "E13",
+    "dept": "Tickets",
+    "intent": "ticket",
+    "title": "2 tickets, Clockenflap Saturday, Section A",
+    "category": "tickets.festivals",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 1400.0,
+    "posted_at": "2026-11-28T08:45:00Z",
+    "attributes": {
+      "event_dates": "2026-12-06/2026-12-07",
+      "ticket_quantity": 2,
+      "face_value": 980,
+      "seat_section": "A",
+      "age_restriction": "all_ages"
+    }
+  },
+  {
+    "key": "E14",
+    "dept": "Fashion",
+    "intent": "sale",
+    "title": "Common Projects Achilles, EU42, white leather",
+    "category": "fashion.shoes-bags.shoes",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 1200.0,
+    "condition": "good",
+    "posted_at": "2026-11-21T10:00:00Z",
+    "attributes": {
+      "brand": "Common Projects",
+      "shoe_size_eu": 42,
+      "colour": "white",
+      "material": "leather",
+      "condition": "good"
+    }
+  },
+  {
+    "key": "E15",
+    "dept": "Fashion",
+    "intent": "sale",
+    "title": "Uniqlo U overshirt, M, navy",
+    "category": "fashion.menswear.shirts",
+    "city": "sg",
+    "currency": "SGD",
+    "price": 25.0,
+    "condition": "like_new",
+    "posted_at": "2026-11-24T16:00:00Z",
+    "attributes": {
+      "brand": "Uniqlo",
+      "clothing_size": "m",
+      "colour": "blue",
+      "material": "fabric",
+      "condition": "like_new"
+    }
+  },
+  {
+    "key": "E16",
+    "dept": "Books",
+    "intent": "sale",
+    "title": "The Three-Body Problem, paperback, English",
+    "category": "books-media.books.fiction",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 60.0,
+    "condition": "good",
+    "posted_at": "2026-11-19T12:00:00Z",
+    "attributes": {
+      "author": "Cixin Liu",
+      "publisher": "Tor",
+      "language": "en",
+      "format": "paperback",
+      "condition": "good",
+      "isbn": "9780765382030"
+    }
+  },
+  {
+    "key": "E17",
+    "dept": "Collectibles",
+    "intent": "sale",
+    "title": "PSA 9 Charizard base set, graded",
+    "category": "collectibles.trading-cards.tcg",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 45000.0,
+    "condition": "good",
+    "posted_at": "2026-11-18T06:30:00Z",
+    "attributes": {
+      "grading_company": "psa",
+      "grade": 9,
+      "condition": "good",
+      "is_signed": 0,
+      "year": 1999
+    }
+  },
+  {
+    "key": "E18",
+    "dept": "Pets",
+    "intent": "free",
+    "title": "Free to a good home: 2-year-old mixed breed cat",
+    "category": "pets.live-animals.cats",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 0.0,
+    "posted_at": "2026-11-28T04:15:00Z",
+    "attributes": {
+      "species": "cat",
+      "age_months": 24,
+      "sex": "female",
+      "vaccinated": 1
+    }
+  },
+  {
+    "key": "E19",
+    "dept": "Tourism",
+    "intent": "sale",
+    "title": "PS5 Slim disc, 2 controllers, 3 games",
+    "category": "electronics.gaming.consoles",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 2600.0,
+    "condition": "like_new",
+    "posted_at": "2026-11-27T20:00:00Z",
+    "attributes": {
+      "brand": "Sony",
+      "platform": "ps5",
+      "storage_gb": 1024,
+      "condition": "like_new",
+      "colour": "white"
+    }
+  },
+  {
+    "key": "E20",
+    "dept": "Community",
+    "intent": "lost_found",
+    "title": "Found: black leather wallet, Central MTR, 28 Nov",
+    "category": "community.lost-found.found",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": null,
+    "posted_at": "2026-11-28T11:00:00Z",
+    "attributes": {
+      "lost_found_date": "2026-11-28",
+      "reward_offered": 0
+    }
+  },
+  {
+    "key": "E21",
+    "dept": "Sports",
+    "intent": "sale",
+    "title": "Decathlon 6-person camping tent, used twice",
+    "category": "sports-outdoors.outdoor.camping",
+    "city": "hk-b",
+    "currency": "HKD",
+    "price": 700.0,
+    "condition": "like_new",
+    "posted_at": "2026-11-17T09:00:00Z",
+    "attributes": {
+      "brand": "Decathlon",
+      "condition": "like_new",
+      "weight_kg": 8.4,
+      "colour": "green"
+    }
+  },
+  {
+    "key": "E22",
+    "dept": "Toys",
+    "intent": "sale",
+    "title": "LEGO 10300 DeLorean, complete with box",
+    "category": "toys-games.toys.construction",
+    "city": "hk-a",
+    "currency": "HKD",
+    "price": 1100.0,
+    "condition": "good",
+    "posted_at": "2026-11-13T14:00:00Z",
+    "attributes": {
+      "brand": "LEGO",
+      "condition": "good",
+      "year": 2022,
+      "colour": "silver"
+    }
+  }
+]

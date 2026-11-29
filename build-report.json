@@ -1,0 +1,13 @@
+{
+  "departments": 21,
+  "categories": 87,
+  "subcategories": 209,
+  "leaves": 243,
+  "categories_without_children_that_are_depth2": 34,
+  "attributes": 87,
+  "attachments": 1477,
+  "attribute_option_values": 221,
+  "filters_defined": 8,
+  "matrix_rows": 3066,
+  "errors": []
+}

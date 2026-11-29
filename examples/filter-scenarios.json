@@ -1,0 +1,129 @@
+[
+  {
+    "id": "S01",
+    "claim": "multi-select brand is OR within the attribute: Apple OR Sony returns every listing either brand",
+    "sql": "select listing_key from listings where id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='brand') and value_text in ('Apple','Sony')) order by listing_key",
+    "expect": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E19"
+    ],
+    "proves": {
+      "claim": "AND between attributes narrows it: on-sale Apple or Sony that are also Like new drops the parts-only MacBook and the open-box headphones",
+      "sql": "select listing_key from listings where intent='sale' and id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='brand') and value_text in ('Apple','Sony')) and id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='condition') and value_option='like_new') order by listing_key",
+      "expect": [
+        "E01",
+        "E19"
+      ]
+    }
+  },
+  {
+    "id": "S02",
+    "claim": "numeric range on storage includes 256 and 1024 and excludes listings that never set the attribute",
+    "sql": "select listing_key from listings where id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='storage_gb') and value_number between 256 and 1024) order by listing_key",
+    "expect": [
+      "E01",
+      "E02",
+      "E03",
+      "E19"
+    ]
+  },
+  {
+    "id": "S03",
+    "claim": "intent is orthogonal to category: phones in this city, for sale only, excludes the wanted ad in the same leaf",
+    "sql": "select listing_key from listings where intent='sale' and category_id = (select id from categories where path='electronics.phones.smartphones') order by listing_key",
+    "expect": [
+      "E01"
+    ]
+  },
+  {
+    "id": "S04",
+    "claim": "price ceiling returns the free listings at 0 and the cheap goods, and nothing above it",
+    "sql": "select listing_key from listings where price_amount is not null and price_amount <= 1500 order by listing_key",
+    "expect": [
+      "E03",
+      "E04",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E18",
+      "E21",
+      "E22"
+    ],
+    "proves": {
+      "claim": "a job with no price is absent from the price filter rather than being treated as 0",
+      "sql": "select listing_key from listings where price_amount is null order by listing_key",
+      "expect": [
+        "E10",
+        "E20"
+      ]
+    }
+  },
+  {
+    "id": "S05",
+    "claim": "date range filters the event-date attribute, not when the listing was posted",
+    "sql": "select listing_key from listings where id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='event_dates') and value_date between '2026-12-01' and '2026-12-31') order by listing_key",
+    "expect": [
+      "E12",
+      "E13"
+    ]
+  },
+  {
+    "id": "S06",
+    "claim": "property filters compose: for rent, 2+ bedrooms, fully furnished, under 30,000",
+    "sql": "select listing_key from listings where intent='rent' and price_amount < 30000 and category_id in (select id from categories where path like 'property.residential-rent.%') and id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='bedrooms') and value_number >= 2) and id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='furnishing') and value_option='full') order by listing_key",
+    "expect": [
+      "E08"
+    ]
+  },
+  {
+    "id": "S07",
+    "claim": "boolean filter: pets allowed is a real control, and false is not the same as unset",
+    "sql": "select listing_key from listings where id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='pet_allowed') and value_boolean = 1) order by listing_key",
+    "expect": [
+      "E08"
+    ]
+  },
+  {
+    "id": "S08",
+    "claim": "category subtree: everything under Electronics across every leaf of it",
+    "sql": "select listing_key from listings where category_id in (select id from categories where path like 'electronics.%') order by listing_key",
+    "expect": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E19"
+    ]
+  },
+  {
+    "id": "S09",
+    "claim": "condition multi-select is OR across three values and silent on listings without the attribute",
+    "sql": "select listing_key from listings where id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='condition') and value_option in ('like_new','open_box','good')) order by listing_key",
+    "expect": [
+      "E01",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E19",
+      "E21",
+      "E22"
+    ]
+  },
+  {
+    "id": "S10",
+    "claim": "a filter on an attribute this category does not carry returns nothing rather than everything",
+    "sql": "select listing_key from listings where category_id = (select id from categories where path='home-living.furniture.sofas-chairs') and id in (select listing_id from listing_attribute_values where attribute_id=(select id from attributes where canonical_key='storage_gb')) order by listing_key",
+    "expect": []
+  }
+]
